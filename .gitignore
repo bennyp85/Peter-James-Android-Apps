@@ -1,0 +1,17 @@
+# Gradle & Android build artifacts
+.gradle/
+**/build/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+captures/
+*.hprof
+*.jks
+*.keystore
+
+# Keep Gradle wrapper and release APKs
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/releases/*.apk

@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.WeBuilt" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/parchment_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <color name="parchment_bg">#FAF8F5</color>
+</resources>
