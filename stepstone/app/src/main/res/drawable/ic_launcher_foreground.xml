@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Connecting stone path -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,64 L54,38 L74,64"
+        android:strokeWidth="6"
+        android:strokeColor="#5A534A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Patient Amber stepping stone -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M34,64 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <!-- Neutral Anchor stepping stone -->
+    <path
+        android:fillColor="#3A352F"
+        android:pathData="M54,38 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <!-- Volunteer Teal stepping stone -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M74,64 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+</vector>

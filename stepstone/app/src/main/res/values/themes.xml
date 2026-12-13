@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.StepStone" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sand_linen_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <color name="sand_linen_bg">#EDE6D8</color>
+</resources>

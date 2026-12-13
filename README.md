@@ -27,18 +27,35 @@ Visual Co-Op Delirium Support App — a zero-fail, offline-first Jetpack Compose
 
 ---
 
-## Building & Testing (`webuilt/`)
+### 2. StepStone (`stepstone/`)
+Tactile 1v1 Grounding App — a visuo-acoustic co-presence and bedside line-of-sight triangulation game designed for **Xiaomi Redmi Pad 2 Pro** (12.1-inch 16:10, 120Hz / 360Hz touch sampling, quad stereo speakers, Android 15 / HyperOS 2.0) and optional **Redmi Smart Pen** sessions between bedbound patients and volunteers.
+
+#### Key Clinical & Hardware Guardrails
+- **True Tabletop Inversion & Zero-Text Play**: Radially/2-fold symmetric bedside landmark icons (`WINDOW`, `CEILING_LIGHT`, `CURTAIN`, `CLOCK`, `FOOTBOARD`, `DOOR`) with zero text strings during active play.
+- **Bedside Line-of-Sight Triangulation (2.0s Hold)**: Claiming a landmark node requires spotting the physical landmark from the pillow and holding the ≥140dp (35mm) target for 2.0 seconds, with clockwise progress sweep, board depression, and rising harmonic sand-timer foley (`150ms` non-punitive decay on early release).
+- **Kinesthetic Drag Resistance & Spatial Foley**: Heavy stone bars dragged from symmetrical player trays move through frame-rate-independent exponential damping (`alpha = 1f - exp(-7.0f * dtSeconds)`) inside `withFrameNanos` with velocity-modulated slate-on-wood friction audio and `normX` quad-speaker stereo panning (`SensoryFoleyEngine`), snapping onto eligible planar edges within `32dp`.
+- **Planar Graph & 30s Volunteer Calibration**: Holding the central emblem for `3.0s` opens Calibration Mode (5–7 draggable landmarks, Bowyer-Watson Delaunay triangulation with `> 65%` perimeter pruning, DataStore persistence). Winning 3-node chains pulse calmly (`1.5s` cycle); stalemates offer a warm ambient reset emblem.
+- **Redmi Smart Pen & HyperOS 2.0 Lockdown**: Accepts Touch and Stylus interchangeably (`48dp` tremor-forgiving stylus hold radius), suppresses all 4 `KEYCODE_STYLUS_BUTTON_*` barrel events and `BUTTON_STYLUS_*` masks, discards `size > 0.35` palm contacts, and activates `startLockTask()` + `systemGestureExclusionRects` + `BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE`.
+
+---
+
+## Building & Testing (`webuilt/` & `stepstone/`)
 
 Requires **JDK 17** and **Android SDK 35** (`compileSdk = 35`, `minSdk = 29`, `targetSdk = 35`).
 
 ```powershell
+# WeBuilt
 cd webuilt
 .\gradlew.bat testDebugUnitTest
 .\gradlew.bat assembleDebug
-.\gradlew.bat assembleRelease
+
+# StepStone
+cd ..\stepstone
+.\gradlew.bat testDebugUnitTest
+.\gradlew.bat assembleDebug
 ```
 
-Prebuilt APK output is placed in `webuilt/releases/WeBuilt-v1.0.0-mvp-debug.apk`.
+Prebuilt APKs are placed in `webuilt/releases/WeBuilt-v1.0.0-mvp-debug.apk` and `stepstone/releases/StepStone-v1.0.0-mvp-debug.apk`.
 
 ---
 
